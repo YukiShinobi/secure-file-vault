@@ -56,3 +56,10 @@ I wanted a project where security is part of the domain model instead of being a
 ---
 
 <div align="center"><sub>YukiShinobi // private by design, not by assumption.</sub></div>
+
+
+## Scope and maintenance — October 2026
+
+An encryption/access-control prototype, not a certified storage service. Production use needs independent security review, key management and restore testing.
+
+This repository is separate from the current featured products: [Project Creation](https://github.com/YukiShinobi/project-creation), [Veyra](https://github.com/YukiShinobi/YukiShinobi-veyra), and [Simply Management](https://github.com/YukiShinobi/SIMPLYMANAGEMENT-WEBSITE). Its README does not constitute verification of a live production deployment.
