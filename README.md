@@ -57,9 +57,8 @@ I wanted a project where security is part of the domain model instead of being a
 
 <div align="center"><sub>YukiShinobi // private by design, not by assumption.</sub></div>
 
+## Reproduce the result
 
-## Scope and maintenance — October 2026
+The suite decrypts the original buffer, rejects a token verified with the wrong secret, and distinguishes an owner/shared user from an unrelated caller. This is a local crypto and authorization exercise; no files, keys or tokens need to be uploaded. Key rotation, storage and a security review remain separate work.
 
-An encryption/access-control prototype, not a certified storage service. Production use needs independent security review, key management and restore testing.
-
-This repository is separate from the current featured products: [Project Creation](https://github.com/YukiShinobi/project-creation), [Veyra](https://github.com/YukiShinobi/YukiShinobi-veyra), and [Simply Management](https://github.com/YukiShinobi/SIMPLYMANAGEMENT-WEBSITE). Its README does not constitute verification of a live production deployment.
+Local verification (28 December 2026): `npm test`; **3 tests passed** using Node 24. The suite checks the local implementation, not a deployed service.
